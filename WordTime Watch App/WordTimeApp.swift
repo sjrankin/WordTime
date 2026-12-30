@@ -7,11 +7,16 @@
 
 import SwiftUI
 
-@main
-struct WordTime_Watch_AppApp: App {
-    var body: some Scene {
-        WindowGroup {
+@main struct WordTime_Watch_AppApp: App
+{
+    @State private var MainClock = CommonClock()
+    
+    var body: some Scene
+    {
+        WindowGroup
+        {
             ContentView()
+                .environment(MainClock)
         }
     }
 }
